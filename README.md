@@ -8,40 +8,28 @@
 
 <br />
 
-<p align="center">
-  <em>Building autonomous AI agents, local-first tools, and aesthetic desktop software — crafted for speed, clarity, and taste.</em>
-</p>
+### Open Source Contributions
 
-<br />
+Merged pull requests to widely used AI agents, LLM serving engines, and developer tools:
 
-### Selected Works
+- [**openai/codex**](https://github.com/openai/codex) — Hardened the Windows sandbox by parsing `PATH` entries for audit roots ([#9319](https://github.com/openai/codex/pull/9319)), cleaning up request files after read ([#9316](https://github.com/openai/codex/pull/9316)), and blocking `.git` file entries under writable roots ([#9314](https://github.com/openai/codex/pull/9314)).
+- [**sgl-project/sglang**](https://github.com/sgl-project/sglang) — Hardened OpenAI upload filename handling in the serving layer ([#17270](https://github.com/sgl-project/sglang/pull/17270)).
+- [**anomalyco/opencode**](https://github.com/anomalyco/opencode) — Improved Chinese UI localization, duration formatting, and punctuation normalization ([#10844](https://github.com/anomalyco/opencode/pull/10844), [#10842](https://github.com/anomalyco/opencode/pull/10842), [#10841](https://github.com/anomalyco/opencode/pull/10841)).
+- [**oraios/serena**](https://github.com/oraios/serena) — Fixed TypeScript SolidLSP rename reliability by ensuring `didOpen` before `textDocument/rename` ([#928](https://github.com/oraios/serena/pull/928)).
+- [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager) — Made Gemini folder tree indentation configurable and refined default spacing ([#298](https://github.com/voyager-crew/voyager/pull/298), [#290](https://github.com/voyager-crew/voyager/pull/290)).
+- [**qew21/Genshin-Subtitles**](https://github.com/qew21/Genshin-Subtitles) — Reduced matcher storage overhead and reclaimed idle CPU OCR memory ([#47](https://github.com/qew21/Genshin-Subtitles/pull/47)).
 
-#### AI Agents
-| Project | Description |
-| :--- | :--- |
-| [**Autonomous-Company**](https://github.com/MaxMiksa/Autonomous-Company) | An autonomous AI company working 24/7 on your own PC across Windows, Linux, and macOS. |
-| [**Gravity**](https://github.com/MaxMiksa/Gravity) | A powerful local-first AI agent studio built for speed and control. |
-| [**Tele-Bot**](https://github.com/MaxMiksa/Tele-Bot) | Clean bridge running on your PC to interact with Claude or Codex straight from Telegram. |
+---
 
-#### Codex Ecosystem
-| Project | Description |
-| :--- | :--- |
-| [**better-codex**](https://github.com/MaxMiksa/better-codex) | Community UX enhancements for Codex on Windows: inline stats, adjustable reading width, and compact diffs. |
-| [**Codex-Workflow-Folder**](https://github.com/MaxMiksa/Codex-Workflow-Folder) `archived` | Clean workflow organization for the Codex VS Code extension. |
-| [**Codex-Notifier**](https://github.com/MaxMiksa/Codex-Notifier) `archived` | Active popup and sound notifications when Codex tasks finish. |
+### Projects
 
-#### Obsidian Aesthetics
-| Project | Description |
-| :--- | :--- |
-| [**Obsidian-MultiColumn-Layout**](https://github.com/MaxMiksa/Obsidian-MultiColumn-Layout) | Magazine-style draggable multi-column layouts in Obsidian while keeping Markdown 100% plain-text readable. |
-| [**Obsidian-Hover-Annotations**](https://github.com/MaxMiksa/Obsidian-Hover-Annotations) | Instant hover annotations, comments, and notes without visual clutter. |
+**AI Agents** — Building autonomous workflows and local-first agent interfaces. [**Autonomous-Company**](https://github.com/MaxMiksa/Autonomous-Company) runs an autonomous AI company 24/7 on your own PC across Windows, Linux, and macOS. [**Gravity**](https://github.com/MaxMiksa/Gravity) is a local-first AI agent studio focused on speed and control, while [**Tele-Bot**](https://github.com/MaxMiksa/Tele-Bot) lets you interact with Claude or Codex running on your PC straight from Telegram.
 
-#### Desktop & Utilities
-| Project | Description |
-| :--- | :--- |
-| [**MyScreen**](https://github.com/MaxMiksa/MyScreen) | Adaptive Windows brightness, color temperature, scenes, and Focus mode that keep pace with you. |
-| [**preview**](https://github.com/MaxMiksa/preview) | On-demand native Windows file preview for desktop applications. |
-| [**M4S-Merger-Tools-Web**](https://github.com/MaxMiksa/M4S-Merger-Tools-Web) · [**Desktop**](https://github.com/MaxMiksa/M4S-Merger-Tools) | One-click M4S audio/video merging in browser or GUI with zero FFmpeg setup. |
+**Codex Ecosystem** — Practical UX enhancements around OpenAI Codex. [**better-codex**](https://github.com/MaxMiksa/better-codex) brings inline stats, adjustable reading width, and compact file diffs to Codex on Windows. Earlier explorations include [**Codex-Workflow-Folder**](https://github.com/MaxMiksa/Codex-Workflow-Folder) *(archived)* for organizing VS Code workflows and [**Codex-Notifier**](https://github.com/MaxMiksa/Codex-Notifier) *(archived)* for task-completion alerts.
+
+**Obsidian Aesthetics** — Bringing editorial typography and frictionless reading to plain-text notes. [**Obsidian-MultiColumn-Layout**](https://github.com/MaxMiksa/Obsidian-MultiColumn-Layout) delivers magazine-style draggable multi-column layouts while keeping Markdown files clean, and [**Obsidian-Hover-Annotations**](https://github.com/MaxMiksa/Obsidian-Hover-Annotations) surfaces inline comments and notes smoothly on hover.
+
+**Desktop & Utilities** — Native-feeling tools crafted for everyday ergonomics. [**MyScreen**](https://github.com/MaxMiksa/MyScreen) keeps Windows brightness, color temperature, scenes, and Focus mode in sync with your day. [**preview**](https://github.com/MaxMiksa/preview) provides on-demand native Windows file preview for desktop apps, and [**M4S-Merger-Tools-Web**](https://github.com/MaxMiksa/M4S-Merger-Tools-Web) ([Desktop](https://github.com/MaxMiksa/M4S-Merger-Tools)) merges M4S audio/video streams in one click without installing FFmpeg.
 
 <br />
 

@@ -1,84 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="948" height="504" viewBox="0 0 948 504" role="img" aria-label="Max Kong Terminal Profile">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="434" viewBox="0 0 900 434" role="img" aria-label="Max Kong Terminal Profile">
   <style>
     .art {
       font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-      font-size: 9.6px;
+      font-size: 10.2px;
       fill: #dce3ea;
     }
     .info {
       font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-      font-size: 15.8px;
+      font-size: 16.0px;
     }
     .text { fill: #c9d1d9; font-weight: 600; }
     .key { fill: #ffa657; }
     .val { fill: #a5d6ff; }
     .muted { fill: #6e7681; }
-    .accent { fill: #3fb950; font-weight: 700; }
   </style>
-  <rect x="0.5" y="0.5" width="947" height="503" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="433" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
   <text class="art">
-    <tspan x="20" y="35.0" xml:space="preserve">                                                                </tspan>
-    <tspan x="20" y="45.8" xml:space="preserve">                          Woq0UJLZbhpmb                         </tspan>
-    <tspan x="20" y="56.6" xml:space="preserve">                    kOUr[_i:&quot;,,:l!!iii~[rUp                     </tspan>
-    <tspan x="20" y="67.3" xml:space="preserve">                 px~;&quot;;I;Illii;&quot;&quot;l&lt;ii;;i&lt;Il+nk                  </tspan>
-    <tspan x="20" y="78.1" xml:space="preserve">               J_,^^,I!!;!+_-]~l;:!&gt;+&lt;:,!l,,&quot;;?x#               </tspan>
-    <tspan x="20" y="88.9" xml:space="preserve">             C-^^&quot;&quot;^^&quot;,&quot;&quot;::;!&gt;!&gt;&lt;iI;;!l&quot;,:,^&quot;&quot;:^)               </tspan>
-    <tspan x="20" y="99.7" xml:space="preserve">            /^^&quot;&quot;^^^^&quot;^&quot;^^:IlI:;;::,^^&quot;^&quot;&quot;^&quot;^^:&quot;;ta             </tspan>
-    <tspan x="20" y="110.5" xml:space="preserve">           j:&quot;&quot;^^^^^:ll;I;:;;l;:I!,^^^^^^^^^^^^^^&quot;/h            </tspan>
-    <tspan x="20" y="121.2" xml:space="preserve">          f^,^^^^^^^^^^^,,^^^^^^^^,,&quot;&quot;^^^^^^^^&quot;:&quot;&quot;^]k           </tspan>
-    <tspan x="20" y="132.0" xml:space="preserve">          x^^^^^^^^^^&quot;;i&gt;~+--]{)||)//()}_i&gt;:&quot;,^&quot;&quot;&quot;&quot;^&gt;Z          </tspan>
-    <tspan x="20" y="142.8" xml:space="preserve">          f^^^^^^&quot;~1jzQphoao*M88W##*hkkbOLCj_i:^^^^&quot;^f          </tspan>
-    <tspan x="20" y="153.6" xml:space="preserve">          Q^^^^^IfCqkha**MW8888&amp;&amp;88&amp;&amp;&amp;&amp;WM#*oqUfi^^^^^}          </tspan>
-    <tspan x="20" y="164.4" xml:space="preserve">           i^^^^1Cwdbhhao#MWW888888888WM##*ohbm),&quot;;,^(          </tspan>
-    <tspan x="20" y="175.1" xml:space="preserve">           m^^^:fLZpkao**MWW&amp;88888&amp;&amp;&amp;&amp;WMM#*akdmf&gt;&lt;&gt;;^X          </tspan>
-    <tspan x="20" y="185.9" xml:space="preserve">            _^^;fCwbo*#MMW&amp;%B%%%%%BB%88WWWM*hpZri&lt;&gt;;!*          </tspan>
-    <tspan x="20" y="196.7" xml:space="preserve">            L^^]CLYZpbo#WM##WWMMMMWWW&amp;&amp;&amp;W#okbkpziI-!)           </tspan>
-    <tspan x="20" y="207.5" xml:space="preserve">             ;;Xvt}}_~__(uCOwddbddmCYx(}-{|xYOZpvli&gt;b           </tspan>
-    <tspan x="20" y="218.3" xml:space="preserve">             }~L|ttftt/{][(rzUOmwCxrf(|ruzuzzcvUa|^r            </tspan>
-    <tspan x="20" y="229.0" xml:space="preserve">            o|-ccxrrujxnzLXznYQZLYw0OOUXYYJL00mOXj]O            </tspan>
-    <tspan x="20" y="239.8" xml:space="preserve">           U(&lt;(nCu([Y1i[rrpZvZdaqJwbZjril)Y1xJqqzU]Xh0          </tspan>
-    <tspan x="20" y="250.6" xml:space="preserve">           t/(rZwmOOOwqbbmkUjpaW#Ujhdpdppbqqdpapwd|qLr*         </tspan>
-    <tspan x="20" y="261.4" xml:space="preserve">           XctUmwqddbdho**oCwaW%BhCko#oa*oahhbpOdbxObmh         </tspan>
-    <tspan x="20" y="272.2" xml:space="preserve">           bzxXU0mqpdddhbqLQka*&amp;WWbZpbhkbkkdpqwpbbuXdp*         </tspan>
-    <tspan x="20" y="282.9" xml:space="preserve">            UcnzJ0ZwpdpbqOLmdhoM#**bba*#*ohkddbdqZbpkb          </tspan>
-    <tspan x="20" y="293.7" xml:space="preserve">            pjjucJmbho**hmpqdaM&amp;*oooboM&amp;8&amp;M#hbpwZ0kpq           </tspan>
-    <tspan x="20" y="304.5" xml:space="preserve">             OccvXOqbhkkOzLvvmqpwJQbqko*#M#*akwZOqpm            </tspan>
-    <tspan x="20" y="315.3" xml:space="preserve">               hxzYQmqddZr1[})(|f/1rZW*oaahkpwZ0boo             </tspan>
-    <tspan x="20" y="326.1" xml:space="preserve">                zXULOmpdddm0YuuYpoooM#**akbpwmZO                </tspan>
-    <tspan x="20" y="336.8" xml:space="preserve">                kcJLOOmOmkohhW8&amp;&amp;WWWM*oakddqwq0a                </tspan>
-    <tspan x="20" y="347.6" xml:space="preserve">                 OvYCLLx)jtftjzzuvXULXzmqddqqmd                 </tspan>
-    <tspan x="20" y="358.4" xml:space="preserve">                  JvXU0Qx|trvcvcYYuxuJLZppqwmZ                  </tspan>
-    <tspan x="20" y="369.2" xml:space="preserve">                  MxzYCZdmQJJJYJL0mda*obqmmZCb                  </tspan>
-    <tspan x="20" y="380.0" xml:space="preserve">                   xxcLLLO0LJJJCL0mpbdddpmLUU#                  </tspan>
-    <tspan x="20" y="390.7" xml:space="preserve">                   xjfnLOZpbbhhhhoooahhb0czLQ                   </tspan>
-    <tspan x="20" y="401.5" xml:space="preserve">                   nrj//uYLmpbkbkhhbdqCvnXLO0                   </tspan>
-    <tspan x="20" y="412.3" xml:space="preserve">                mCzuurjt///truzczzcnxrrcJQZmZwmOk#              </tspan>
-    <tspan x="20" y="423.1" xml:space="preserve">           aYf{:)Jnvzvnrrjf/////ttfjxcULQmpqmZb?,&gt;?cd           </tspan>
-    <tspan x="20" y="433.9" xml:space="preserve">       hcn];^^^^/OvcJUznjrrjjtffjxncXCL0wbbdqwkpII;&quot;!&lt;]/cOk     </tspan>
-    <tspan x="20" y="444.6" xml:space="preserve">  hUr}~;^,:l;&quot;&quot;^iZUzULCUcnrjjjrucXJQOOZqkkbdpbkW],!Ii&gt;!I;;l&gt;?/Yd</tspan>
-    <tspan x="20" y="455.4" xml:space="preserve">?i;&quot;&quot;,,I!i!ll,&quot;^^cpXXQO0LYcvvcUQZwppqmpkkkbddh*W&gt;,lIi~&lt;&lt;&lt;&gt;i!I;:I</tspan>
-    <tspan x="20" y="466.2" xml:space="preserve">^,:llI!lll!l!::&quot;^!qmYQZmmZ0QQQ0Owqwmmqbkbbbdka%J^llI&gt;~&gt;&gt;&gt;&gt;iii&gt;ii</tspan>
-    <tspan x="20" y="477.0" xml:space="preserve">I,;:l;IlI;I!ll:I&quot;&quot;-pQQqdqwwmOZZZZmwqpdbdpbkbhMa!:llI&lt;~&lt;&gt;&gt;&gt;&gt;iiii!</tspan>
+    <tspan x="24" y="33.0" xml:space="preserve">                                                        </tspan>
+    <tspan x="24" y="43.6" xml:space="preserve">                     hp0YnffxcCCzUq                     </tspan>
+    <tspan x="24" y="54.2" xml:space="preserve">                bc|{-!I&quot;^&quot;^&quot;:lII:I&lt;]1vb                 </tspan>
+    <tspan x="24" y="64.8" xml:space="preserve">             Mz?:^&quot;;l;i+_-&lt;:&quot;I&lt;~&lt;:;i:&quot;;]vp              </tspan>
+    <tspan x="24" y="75.4" xml:space="preserve">           #cl^^^&quot;,;:,Il!~&lt;&gt;&gt;lIli!&quot;:;&quot;&quot;^&quot;^c             </tspan>
+    <tspan x="24" y="86.0" xml:space="preserve">          ql^^&quot;^^^^^^^^:Il:;I;:&quot;^&quot;^&quot;&quot;^^^:^lz            </tspan>
+    <tspan x="24" y="96.6" xml:space="preserve">         q&gt;^&quot;^^^^&quot;;l;I;:;I;,;;&quot;^^^^^^^^^^^^;n           </tspan>
+    <tspan x="24" y="107.2" xml:space="preserve">        o+^&quot;^^^^^^^^^^^^^^^^&quot;:;I;;&quot;&quot;^^^&quot;&quot;:,^^|M         </tspan>
+    <tspan x="24" y="117.8" xml:space="preserve">        8_^^^^^^&quot;l&lt;[/rnuvzCQQCCCYXct1}I,^^^^&quot;^{         </tspan>
+    <tspan x="24" y="128.4" xml:space="preserve">         _^^^^&quot;}c0qk#W&amp;8%B@B8%8&amp;WWWohbLj[;^^^^!W        </tspan>
+    <tspan x="24" y="139.0" xml:space="preserve">         C^^^^}Lpkhhao*M&amp;&amp;&amp;&amp;88888&amp;MM##okm1^&quot;,&quot;l         </tspan>
+    <tspan x="24" y="149.6" xml:space="preserve">          -^^:jQmdhao*MWW88888&amp;&amp;&amp;WM##ohdqji&gt;!^]         </tspan>
+    <tspan x="24" y="160.2" xml:space="preserve">          Z^^;r0pa#M&amp;&amp;&amp;8%%%%%%BB%%88&amp;Mobwxi&lt;&gt;&quot;C         </tspan>
+    <tspan x="24" y="170.8" xml:space="preserve">           ~^{LzvCCOwkho*M##*##*okbqqwwbbL~l_&lt;          </tspan>
+    <tspan x="24" y="181.4" xml:space="preserve">           u,Uj(}?~&lt;i_(vJ0wqqOcn|]-_{(nXYZ0&gt;;U          </tspan>
+    <tspan x="24" y="192.0" xml:space="preserve">           O&gt;YxrnvvzvnnrncLZQYYXYYLZ0L0CJJm1-           </tspan>
+    <tspan x="24" y="202.6" xml:space="preserve">          U][xUx{tji[rYqYYwb0QbpYn_ifnfUwqcr)bk         </tspan>
+    <tspan x="24" y="213.2" xml:space="preserve">         k}|/0m0C0Z0wqOkxQhW*vUoZwO0pmZqkppLrpnq        </tspan>
+    <tspan x="24" y="223.8" xml:space="preserve">         *vxcZwpbbbh**#wLk#%%d0h**o*oahkpZbZndwd        </tspan>
+    <tspan x="24" y="234.4" xml:space="preserve">          0uvUQmmppqbpOJqhoMMMdwbhhbkbdpppdqcmdo        </tspan>
+    <tspan x="24" y="245.0" xml:space="preserve">          ouxcY0wdbhabZZpk*W#*aba#WW#*kddpmZadb         </tspan>
+    <tspan x="24" y="255.6" xml:space="preserve">           0rnvJqbaoow0mCpa*kqhad*M&amp;WM*hpm0wqw          </tspan>
+    <tspan x="24" y="266.2" xml:space="preserve">            #pnzCZpddQt1[/rrx(tUa*aooakpm0pha           </tspan>
+    <tspan x="24" y="276.8" xml:space="preserve">              zXJ0ZpbdmQUuxcmbdhM#*akbqmZO              </tspan>
+    <tspan x="24" y="287.4" xml:space="preserve">              kcC00Z0OkhdaWMMMWW*hhbdpwqOa              </tspan>
+    <tspan x="24" y="298.0" xml:space="preserve">               OvUCQu{))/txuxnnvcuOpbpqmb               </tspan>
+    <tspan x="24" y="308.6" xml:space="preserve">                JvYLmCccXUYUQLULwdqpqwm0                </tspan>
+    <tspan x="24" y="319.2" xml:space="preserve">                pjzCQZZLUYzYUQqkhkdpwQUw                </tspan>
+    <tspan x="24" y="329.8" xml:space="preserve">                ptjvQ0mpppbbbkhahhkZYYJk                </tspan>
+    <tspan x="24" y="340.4" xml:space="preserve">                pfr/fcJOpbhkhahbd0zuX0Qh                </tspan>
+    <tspan x="24" y="351.0" xml:space="preserve">             k0Ucuxjt///fxvvcvuxrrcJ0mZZqCmk            </tspan>
+    <tspan x="24" y="361.6" xml:space="preserve">         px]~^/JnXzuxjjft///tfjxcULOqpqZbt^l+x0k        </tspan>
+    <tspan x="24" y="372.2" xml:space="preserve">    kZn_~:^^^^)0vYCUcxrrjffjxuzUQ0Zdkbpqbo&lt;I;:l!&lt;]|uLb  </tspan>
+    <tspan x="24" y="382.8" xml:space="preserve">Jr[i;^&quot;;Il!:&quot;^ImCzC0LUvnxnvYLOmqmmbhkdpbhW_,!l~&lt;i!;;;I&lt;{</tspan>
+    <tspan x="24" y="393.4" xml:space="preserve">^^,I;l!l!ll;,&quot;^(kUCZZZ0LCCQOqpqwwdkbbbdh&amp;w&quot;Ill~&lt;&gt;&gt;&gt;&gt;ii!I</tspan>
+    <tspan x="24" y="404.0" xml:space="preserve">;;;I;IlI;lll;;&quot;&quot;vwCwdqwmZOZZZmwqpbdpbbb*M-,!l!~&lt;&gt;&gt;&gt;iiiii</tspan>
   </text>
   <text class="info">
-    <tspan x="398" y="38.0" xml:space="preserve"><tspan class="text">max@miksa</tspan><tspan class="muted"> ------------------------------------------------</tspan></tspan>
-    <tspan x="398" y="60.6" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Role:</tspan><tspan class="muted"> ............... </tspan><tspan class="val">Independent Developer &amp; AI Builder</tspan></tspan>
-    <tspan x="398" y="83.2" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Focus:</tspan><tspan class="muted"> ........... </tspan><tspan class="val">Autonomous Agents &amp; Local-first Tools</tspan></tspan>
-    <tspan x="398" y="105.8" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Aesthetic:</tspan><tspan class="muted"> ............... </tspan><tspan class="val">Minimalist UI &amp; Desktop Craft</tspan></tspan>
-    <tspan x="398" y="128.4" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">OS:</tspan><tspan class="muted"> ......................................... </tspan><tspan class="val">Windows 11</tspan></tspan>
-    <tspan x="398" y="164.8" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Languages.Core:</tspan><tspan class="muted"> ..................... </tspan><tspan class="val">TypeScript, Go, C#</tspan></tspan>
-    <tspan x="398" y="187.4" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Languages.Also:</tspan><tspan class="muted"> .... </tspan><tspan class="val">Rust (hate its build times &amp; bloat)</tspan></tspan>
-    <tspan x="398" y="210.0" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Frameworks:</tspan><tspan class="muted"> .................................. </tspan><tspan class="val">NSH, MyGo</tspan></tspan>
-    <tspan x="398" y="246.4" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Craft.AI:</tspan><tspan class="muted"> ........... </tspan><tspan class="val">Multi-Agent Systems, Codex Tooling</tspan></tspan>
-    <tspan x="398" y="269.0" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Craft.Desktop:</tspan><tspan class="muted"> ........ </tspan><tspan class="val">Native UX, Display &amp; Media Tools</tspan></tspan>
-    <tspan x="398" y="305.4" xml:space="preserve"><tspan class="text">- Contact </tspan><tspan class="muted">------------------------------------------------</tspan></tspan>
-    <tspan x="398" y="328.0" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Email.Alumni:</tspan><tspan class="muted"> .................. </tspan><tspan class="val">zheyuank@alumni.cmu.edu</tspan></tspan>
-    <tspan x="398" y="350.6" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Email.Personal:</tspan><tspan class="muted"> ................ </tspan><tspan class="val">kongzheyuan@outlook.com</tspan></tspan>
-    <tspan x="398" y="373.2" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">GitHub:</tspan><tspan class="muted"> ............................ </tspan><tspan class="val">github.com/MaxMiksa</tspan></tspan>
-    <tspan x="398" y="409.6" xml:space="preserve"><tspan class="text">- GitHub Stats </tspan><tspan class="muted">-------------------------------------------</tspan></tspan>
-    <tspan x="398" y="432.2" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Repos:</tspan><tspan class="muted"> .............. </tspan><tspan class="val" id="repos_data">26</tspan><tspan class="muted"> | </tspan><tspan class="key">Stars:</tspan><tspan class="muted"> ................. </tspan><tspan class="val" id="stars_data">3.6k</tspan></tspan>
-    <tspan x="398" y="454.8" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Commits:</tspan><tspan class="muted"> .......... </tspan><tspan class="val" id="commits_data">1.4k</tspan><tspan class="muted"> | </tspan><tspan class="key">PRs:</tspan><tspan class="muted"> ..................... </tspan><tspan class="val" id="prs_data">83</tspan></tspan>
-    <tspan x="398" y="477.4" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Followers:</tspan><tspan class="muted"> ......... </tspan><tspan class="val" id="followers_data">111</tspan><tspan class="muted"> | </tspan><tspan class="key">Rank:</tspan><tspan class="muted"> ..................... </tspan><tspan class="accent" id="rank_data">A</tspan></tspan>
+    <tspan x="362" y="36.0" xml:space="preserve"><tspan class="text">max@miksa</tspan><tspan class="muted"> ------------------------------------------------</tspan></tspan>
+    <tspan x="362" y="60.6" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Role:</tspan><tspan class="muted"> ............... </tspan><tspan class="val">Independent Developer &amp; AI Builder</tspan></tspan>
+    <tspan x="362" y="85.2" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Focus:</tspan><tspan class="muted"> ........... </tspan><tspan class="val">Autonomous Agents &amp; Local-first Tools</tspan></tspan>
+    <tspan x="362" y="109.8" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Aesthetic:</tspan><tspan class="muted"> ............... </tspan><tspan class="val">Minimalist UI &amp; Desktop Craft</tspan></tspan>
+    <tspan x="362" y="134.4" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">OS:</tspan><tspan class="muted"> ......................................... </tspan><tspan class="val">Windows 11</tspan></tspan>
+    <tspan x="362" y="175.0" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Languages.Core:</tspan><tspan class="muted"> ..................... </tspan><tspan class="val">TypeScript, Go, C#</tspan></tspan>
+    <tspan x="362" y="199.6" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Languages.Also:</tspan><tspan class="muted"> .... </tspan><tspan class="val">Rust (hate its build times &amp; bloat)</tspan></tspan>
+    <tspan x="362" y="224.2" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Frameworks:</tspan><tspan class="muted"> .................................. </tspan><tspan class="val">NSH, MyGo</tspan></tspan>
+    <tspan x="362" y="264.8" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Craft.AI:</tspan><tspan class="muted"> ........... </tspan><tspan class="val">Multi-Agent Systems, Codex Tooling</tspan></tspan>
+    <tspan x="362" y="289.4" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Craft.Desktop:</tspan><tspan class="muted"> ........ </tspan><tspan class="val">Native UX, Display &amp; Media Tools</tspan></tspan>
+    <tspan x="362" y="330.0" xml:space="preserve"><tspan class="text">- Contact </tspan><tspan class="muted">------------------------------------------------</tspan></tspan>
+    <tspan x="362" y="354.6" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Email.Alumni:</tspan><tspan class="muted"> .................. </tspan><tspan class="val">zheyuank@alumni.cmu.edu</tspan></tspan>
+    <tspan x="362" y="379.2" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">Email.Personal:</tspan><tspan class="muted"> ................ </tspan><tspan class="val">kongzheyuan@outlook.com</tspan></tspan>
+    <tspan x="362" y="403.8" xml:space="preserve"><tspan class="muted">. </tspan><tspan class="key">GitHub:</tspan><tspan class="muted"> ............................ </tspan><tspan class="val">github.com/MaxMiksa</tspan></tspan>
   </text>
 </svg>
