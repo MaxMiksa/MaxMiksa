@@ -6,23 +6,26 @@
   </picture>
 </div>
 
-<br />
-
 ### Open Source Contributions
 
-[**openai/codex**](https://github.com/openai/codex) &nbsp;·&nbsp; [**sgl-project/sglang**](https://github.com/sgl-project/sglang) &nbsp;·&nbsp; [**anomalyco/opencode**](https://github.com/anomalyco/opencode) &nbsp;·&nbsp; [**oraios/serena**](https://github.com/oraios/serena) &nbsp;·&nbsp; [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager)
+[**anomalyco/opencode**](https://github.com/anomalyco/opencode) ★ 230k &nbsp;·&nbsp; [**openai/codex**](https://github.com/openai/codex) ★ 136.8k &nbsp;·&nbsp; [**sgl-project/sglang**](https://github.com/sgl-project/sglang) ★ 39.2k &nbsp;·&nbsp; [**oraios/serena**](https://github.com/oraios/serena) ★ 31.8k &nbsp;·&nbsp; [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager) ★ 20.8k
 
 ---
 
-### Projects
+### Featured Projects
+
+- [**Autonomous-Company**](https://github.com/MaxMiksa/Autonomous-Company) ★ 3.2k — Runs an autonomous AI company 24/7 on your own PC across Windows, Linux, and macOS.
+- [**Better-Codex**](https://github.com/MaxMiksa/better-codex) — Inline stats, adjustable reading width, and compact file diffs for Codex on Windows.
+- [**MyScreen**](https://github.com/MaxMiksa/MyScreen) — Keeps Windows brightness, color temperature, scenes, and Focus mode in sync with your day.
+- [**FlashPeek**](https://github.com/MaxMiksa/flashpeek) — A fast, zero-dependency file previewer for Windows with in-place editing.
+
+### More Projects
 
 **AI Agents**
-- [**Autonomous-Company**](https://github.com/MaxMiksa/Autonomous-Company) — Runs an autonomous AI company 24/7 on your own PC across Windows, Linux, and macOS.
 - [**Gravity**](https://github.com/MaxMiksa/Gravity) — A local-first AI agent studio focused on speed and control.
 - [**Tele-Bot**](https://github.com/MaxMiksa/Tele-Bot) — Interact with Claude or Codex running on your PC straight from Telegram.
 
 **Codex Ecosystem**
-- [**better-codex**](https://github.com/MaxMiksa/better-codex) — Inline stats, adjustable reading width, and compact file diffs for Codex on Windows.
 - [**Codex-Workflow-Folder**](https://github.com/MaxMiksa/Codex-Workflow-Folder) *(archived)* — Clean workflow organization for the Codex VS Code extension.
 - [**Codex-Notifier**](https://github.com/MaxMiksa/Codex-Notifier) *(archived)* — Active popup and sound alerts when Codex tasks finish.
 
@@ -31,8 +34,6 @@
 - [**Obsidian-Hover-Annotations**](https://github.com/MaxMiksa/Obsidian-Hover-Annotations) — Surfaces inline comments and notes smoothly on hover.
 
 **Desktop & Utilities**
-- [**MyScreen**](https://github.com/MaxMiksa/MyScreen) — Keeps Windows brightness, color temperature, scenes, and Focus mode in sync with your day.
-- [**preview**](https://github.com/MaxMiksa/preview) — On-demand native Windows file preview for desktop apps.
 - [**M4S-Merger-Tools-Web**](https://github.com/MaxMiksa/M4S-Merger-Tools-Web) ([Desktop](https://github.com/MaxMiksa/M4S-Merger-Tools)) — Merges M4S audio/video streams in one click without installing FFmpeg.
 
 <br />
