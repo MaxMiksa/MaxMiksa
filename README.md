@@ -8,11 +8,12 @@
 
 ### Open Source Contributions
 
-[**anomalyco/opencode**](https://github.com/anomalyco/opencode) ★ 230k &nbsp;·&nbsp; [**openai/codex**](https://github.com/openai/codex) ★ 136.8k &nbsp;·&nbsp; [**sgl-project/sglang**](https://github.com/sgl-project/sglang) ★ 39.2k &nbsp;·&nbsp; [**oraios/serena**](https://github.com/oraios/serena) ★ 31.8k &nbsp;·&nbsp; [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager) ★ 20.8k
+[**anomalyco/opencode**](https://github.com/anomalyco/opencode) ★ 230k &nbsp;·&nbsp; [**openai/codex**](https://github.com/openai/codex) ★ 136.8k &nbsp;·&nbsp; [**sgl-project/sglang**](https://github.com/sgl-project/sglang) ★ 39.2k  
+[**oraios/serena**](https://github.com/oraios/serena) ★ 31.8k &nbsp;·&nbsp; [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager) ★ 20.8k
 
 ---
 
-### Featured Projects
+### 🌟 Featured Projects
 
 - [**Autonomous-Company**](https://github.com/MaxMiksa/Autonomous-Company) ★ 3.2k — Runs an autonomous AI company 24/7 on your own PC across Windows, Linux, and macOS.
 - [**Better-Codex**](https://github.com/MaxMiksa/better-codex) — Inline stats, adjustable reading width, and compact file diffs for Codex on Windows.
@@ -25,13 +26,13 @@
 - [**Gravity**](https://github.com/MaxMiksa/Gravity) — A local-first AI agent studio focused on speed and control.
 - [**Tele-Bot**](https://github.com/MaxMiksa/Tele-Bot) — Interact with Claude or Codex running on your PC straight from Telegram.
 
+**Obsidian Ecosystem**
+- [**Obsidian-MultiColumn-Layout**](https://github.com/MaxMiksa/Obsidian-MultiColumn-Layout) — Magazine-style draggable multi-column layouts while keeping Markdown files clean and plain-text readable.
+- [**Obsidian-Hover-Annotations**](https://github.com/MaxMiksa/Obsidian-Hover-Annotations) — Surfaces inline comments and notes smoothly on hover.
+
 **Codex Ecosystem**
 - [**Codex-Workflow-Folder**](https://github.com/MaxMiksa/Codex-Workflow-Folder) *(archived)* — Clean workflow organization for the Codex VS Code extension.
 - [**Codex-Notifier**](https://github.com/MaxMiksa/Codex-Notifier) *(archived)* — Active popup and sound alerts when Codex tasks finish.
-
-**Obsidian Aesthetics**
-- [**Obsidian-MultiColumn-Layout**](https://github.com/MaxMiksa/Obsidian-MultiColumn-Layout) — Magazine-style draggable multi-column layouts while keeping Markdown files clean and plain-text readable.
-- [**Obsidian-Hover-Annotations**](https://github.com/MaxMiksa/Obsidian-Hover-Annotations) — Surfaces inline comments and notes smoothly on hover.
 
 **Desktop & Utilities**
 - [**M4S-Merger-Tools-Web**](https://github.com/MaxMiksa/M4S-Merger-Tools-Web) ([Desktop](https://github.com/MaxMiksa/M4S-Merger-Tools)) — Merges M4S audio/video streams in one click without installing FFmpeg.
