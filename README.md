@@ -16,13 +16,24 @@
 
 ### Projects
 
-**AI Agents** — Building autonomous workflows and local-first agent interfaces. [**Autonomous-Company**](https://github.com/MaxMiksa/Autonomous-Company) runs an autonomous AI company 24/7 on your own PC across Windows, Linux, and macOS. [**Gravity**](https://github.com/MaxMiksa/Gravity) is a local-first AI agent studio focused on speed and control, while [**Tele-Bot**](https://github.com/MaxMiksa/Tele-Bot) lets you interact with Claude or Codex running on your PC straight from Telegram.
+**AI Agents**
+- [**Autonomous-Company**](https://github.com/MaxMiksa/Autonomous-Company) — Runs an autonomous AI company 24/7 on your own PC across Windows, Linux, and macOS.
+- [**Gravity**](https://github.com/MaxMiksa/Gravity) — A local-first AI agent studio focused on speed and control.
+- [**Tele-Bot**](https://github.com/MaxMiksa/Tele-Bot) — Interact with Claude or Codex running on your PC straight from Telegram.
 
-**Codex Ecosystem** — Practical UX enhancements around OpenAI Codex. [**better-codex**](https://github.com/MaxMiksa/better-codex) brings inline stats, adjustable reading width, and compact file diffs to Codex on Windows. Earlier explorations include [**Codex-Workflow-Folder**](https://github.com/MaxMiksa/Codex-Workflow-Folder) *(archived)* for organizing VS Code workflows and [**Codex-Notifier**](https://github.com/MaxMiksa/Codex-Notifier) *(archived)* for task-completion alerts.
+**Codex Ecosystem**
+- [**better-codex**](https://github.com/MaxMiksa/better-codex) — Inline stats, adjustable reading width, and compact file diffs for Codex on Windows.
+- [**Codex-Workflow-Folder**](https://github.com/MaxMiksa/Codex-Workflow-Folder) *(archived)* — Clean workflow organization for the Codex VS Code extension.
+- [**Codex-Notifier**](https://github.com/MaxMiksa/Codex-Notifier) *(archived)* — Active popup and sound alerts when Codex tasks finish.
 
-**Obsidian Aesthetics** — Bringing editorial typography and frictionless reading to plain-text notes. [**Obsidian-MultiColumn-Layout**](https://github.com/MaxMiksa/Obsidian-MultiColumn-Layout) delivers magazine-style draggable multi-column layouts while keeping Markdown files clean, and [**Obsidian-Hover-Annotations**](https://github.com/MaxMiksa/Obsidian-Hover-Annotations) surfaces inline comments and notes smoothly on hover.
+**Obsidian Aesthetics**
+- [**Obsidian-MultiColumn-Layout**](https://github.com/MaxMiksa/Obsidian-MultiColumn-Layout) — Magazine-style draggable multi-column layouts while keeping Markdown files clean and plain-text readable.
+- [**Obsidian-Hover-Annotations**](https://github.com/MaxMiksa/Obsidian-Hover-Annotations) — Surfaces inline comments and notes smoothly on hover.
 
-**Desktop & Utilities** — Native-feeling tools crafted for everyday ergonomics. [**MyScreen**](https://github.com/MaxMiksa/MyScreen) keeps Windows brightness, color temperature, scenes, and Focus mode in sync with your day. [**preview**](https://github.com/MaxMiksa/preview) provides on-demand native Windows file preview for desktop apps, and [**M4S-Merger-Tools-Web**](https://github.com/MaxMiksa/M4S-Merger-Tools-Web) ([Desktop](https://github.com/MaxMiksa/M4S-Merger-Tools)) merges M4S audio/video streams in one click without installing FFmpeg.
+**Desktop & Utilities**
+- [**MyScreen**](https://github.com/MaxMiksa/MyScreen) — Keeps Windows brightness, color temperature, scenes, and Focus mode in sync with your day.
+- [**preview**](https://github.com/MaxMiksa/preview) — On-demand native Windows file preview for desktop apps.
+- [**M4S-Merger-Tools-Web**](https://github.com/MaxMiksa/M4S-Merger-Tools-Web) ([Desktop](https://github.com/MaxMiksa/M4S-Merger-Tools)) — Merges M4S audio/video streams in one click without installing FFmpeg.
 
 <br />
 
