@@ -47,5 +47,5 @@
   </picture>
 </div>
 
-<!-- Global invisible view counter (shared across MaxMiksa repos). Remove width="1" height="1" to reveal as badge. -->
-<img src="https://komarev.com/ghpvc/?username=MaxMiksa&color=ffa657&style=flat-square&label=VIEWS" width="1" height="1" alt="" />
+<!-- Global invisible view counter (shared across MaxMiksa repos). Remove width="1" height="1" and wrap in <div align="center"> to reveal. -->
+<img src="https://count.getloli.com/@MaxMiksa?theme=3d-num&length=7&darkmode=auto" width="1" height="1" alt="" />
