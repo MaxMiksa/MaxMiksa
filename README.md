@@ -10,14 +10,7 @@
 
 ### Open Source Contributions
 
-Merged pull requests to widely used AI agents, LLM serving engines, and developer tools:
-
-- [**openai/codex**](https://github.com/openai/codex) — Hardened the Windows sandbox by parsing `PATH` entries for audit roots ([#9319](https://github.com/openai/codex/pull/9319)), cleaning up request files after read ([#9316](https://github.com/openai/codex/pull/9316)), and blocking `.git` file entries under writable roots ([#9314](https://github.com/openai/codex/pull/9314)).
-- [**sgl-project/sglang**](https://github.com/sgl-project/sglang) — Hardened OpenAI upload filename handling in the serving layer ([#17270](https://github.com/sgl-project/sglang/pull/17270)).
-- [**anomalyco/opencode**](https://github.com/anomalyco/opencode) — Improved Chinese UI localization, duration formatting, and punctuation normalization ([#10844](https://github.com/anomalyco/opencode/pull/10844), [#10842](https://github.com/anomalyco/opencode/pull/10842), [#10841](https://github.com/anomalyco/opencode/pull/10841)).
-- [**oraios/serena**](https://github.com/oraios/serena) — Fixed TypeScript SolidLSP rename reliability by ensuring `didOpen` before `textDocument/rename` ([#928](https://github.com/oraios/serena/pull/928)).
-- [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager) — Made Gemini folder tree indentation configurable and refined default spacing ([#298](https://github.com/voyager-crew/voyager/pull/298), [#290](https://github.com/voyager-crew/voyager/pull/290)).
-- [**qew21/Genshin-Subtitles**](https://github.com/qew21/Genshin-Subtitles) — Reduced matcher storage overhead and reclaimed idle CPU OCR memory ([#47](https://github.com/qew21/Genshin-Subtitles/pull/47)).
+[**openai/codex**](https://github.com/openai/codex) &nbsp;·&nbsp; [**sgl-project/sglang**](https://github.com/sgl-project/sglang) &nbsp;·&nbsp; [**anomalyco/opencode**](https://github.com/anomalyco/opencode) &nbsp;·&nbsp; [**oraios/serena**](https://github.com/oraios/serena) &nbsp;·&nbsp; [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager)
 
 ---
 
