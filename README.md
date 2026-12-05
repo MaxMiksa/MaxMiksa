@@ -9,7 +9,7 @@
 ### Open Source Contributions
 
 [**anomalyco/opencode**](https://github.com/anomalyco/opencode) ★ 230k &nbsp;·&nbsp; [**openai/codex**](https://github.com/openai/codex) ★ 136.8k &nbsp;·&nbsp; [**sgl-project/sglang**](https://github.com/sgl-project/sglang) ★ 39.2k  
-[**oraios/serena**](https://github.com/oraios/serena) ★ 31.8k &nbsp;·&nbsp; [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager) ★ 20.8k
+[**oraios/serena**](https://github.com/oraios/serena) ★ 31.8k &nbsp;·&nbsp; [**voyager-crew/voyager**](https://github.com/voyager-crew/voyager) ★ 20.8k &nbsp;·&nbsp; [**longbridge/nsh**](https://github.com/longbridge/nsh) ★ 3.9k
 
 ---
 
